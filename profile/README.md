@@ -17,7 +17,7 @@
 
 <p align="center">
   <strong>Contact:</strong>
-  <a href="mailto:YOUR_EMAIL_ADDRESS">contact@romimax.com</a>
+  <a href="mailto:contact@romimax.com">contact@romimax.com</a>
 </p>
 
 ---
