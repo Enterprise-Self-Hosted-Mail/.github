@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/Enterprise-Self-Hosted-Mail/mail-releases">Releases</a>
   ·
-  <a href="mailto:YOUR_EMAIL_ADDRESS">Contact Us</a>
+  <a href="mailto:contact@romimax.com">Contact Us</a>
 </p>
 
 <p align="center">
